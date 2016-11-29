@@ -7,4 +7,4 @@ Website: http://igoradamenko.com/whatcolourisit
 
 Original idea and website by J.E.Murphy: http://jemurphy.org/
 
-Supplemented by Igor Adamenko: http://igoradamenko.com
+Edited by Igor Adamenko: http://igoradamenko.com
